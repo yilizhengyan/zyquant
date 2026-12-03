@@ -21,7 +21,7 @@ from typing import NamedTuple
 import numpy as np
 from scipy import special, stats
 
-from zyquant.model.inputs import (ExerciseStyle, OptionInputs, OptionType, Kind, Style, check_steps)
+from .inputs import (ExerciseStyle, OptionInputs, OptionType, Kind, Style, check_steps)
 
 __all__ = ["binomial_price", "binomial_option", "BinomialModel", "plot_binomial_tree"]
 
